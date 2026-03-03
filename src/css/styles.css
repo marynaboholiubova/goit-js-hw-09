@@ -16,3 +16,43 @@
 @import url('./badges.css');
 @import url('./back-link.css');
 @import url('./footer.css');
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+.gallery {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+}
+
+.gallery-item {
+  width: calc((100% - 40px) / 3);
+}
+
+.gallery-image {
+  width: 100%;
+  display: block;
+}
+
+.feedback-form {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.feedback-form button {
+  padding: 10px;
+  cursor: pointer;
+}
